@@ -1,0 +1,721 @@
+{
+  "accessors": [
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2643,
+      "max": [
+        0.4995356500148773,
+        0.49958038330078125,
+        0.02366502769291401
+      ],
+      "min": [
+        -0.49940672516822815,
+        -0.48794615268707275,
+        -0.02366502769291401
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 31716,
+      "componentType": 5126,
+      "count": 2643,
+      "max": [
+        0.9985401034355164,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -0.9996404051780701,
+        -0.9178960919380188,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 15810,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 63432,
+      "componentType": 5126,
+      "count": 2407,
+      "max": [
+        0.4999053180217743,
+        0.4998794496059418,
+        0.06006598100066185
+      ],
+      "min": [
+        -0.5,
+        -0.5,
+        -0.06006598100066185
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 92316,
+      "componentType": 5126,
+      "count": 2407,
+      "max": [
+        0.9768158793449402,
+        0.999970555305481,
+        0.9999992847442627
+      ],
+      "min": [
+        -0.9931013584136963,
+        -0.999870777130127,
+        -0.9999992847442627
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 63240,
+      "componentType": 5125,
+      "count": 14418,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 121200,
+      "componentType": 5126,
+      "count": 11931,
+      "max": [
+        0.4999806880950928,
+        0.49994972348213196,
+        0.2182541936635971
+      ],
+      "min": [
+        -0.4998323321342468,
+        -0.4999787211418152,
+        -0.2182541936635971
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 264372,
+      "componentType": 5126,
+      "count": 11931,
+      "max": [
+        0.9990661144256592,
+        0.9999036192893982,
+        0.9999991655349731
+      ],
+      "min": [
+        -0.9999999403953552,
+        -0.999958336353302,
+        -0.9999991655349731
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 120912,
+      "componentType": 5125,
+      "count": 71520,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 407544,
+      "componentType": 5126,
+      "count": 9197,
+      "max": [
+        0.5,
+        0.4997597336769104,
+        0.38580676913261414
+      ],
+      "min": [
+        -0.5,
+        -0.4997948408126831,
+        -0.38580676913261414
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 517908,
+      "componentType": 5126,
+      "count": 9197,
+      "max": [
+        1.0,
+        0.9993361234664917,
+        0.9999618530273438
+      ],
+      "min": [
+        -1.0,
+        -0.9995840787887573,
+        -0.9999618530273438
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 406992,
+      "componentType": 5125,
+      "count": 55170,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 628272,
+      "componentType": 5126,
+      "count": 8075,
+      "max": [
+        0.49981504678726196,
+        0.49991464614868164,
+        0.1741974949836731
+      ],
+      "min": [
+        -0.4999255836009979,
+        -0.5,
+        -0.1741974949836731
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 725172,
+      "componentType": 5126,
+      "count": 8075,
+      "max": [
+        0.9998536109924316,
+        0.9982523322105408,
+        0.9999933242797852
+      ],
+      "min": [
+        -0.9922298789024353,
+        -0.9953216910362244,
+        -0.9999933242797852
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 627672,
+      "componentType": 5125,
+      "count": 48438,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 822072,
+      "componentType": 5126,
+      "count": 7745,
+      "max": [
+        0.4999999701976776,
+        0.5,
+        0.32224583625793457
+      ],
+      "min": [
+        -0.49974215030670166,
+        -0.5,
+        -0.32224583625793457
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 915012,
+      "componentType": 5126,
+      "count": 7745,
+      "max": [
+        0.9999999403953552,
+        0.9980558753013611,
+        0.9999834299087524
+      ],
+      "min": [
+        -0.9985352158546448,
+        -0.9997084736824036,
+        -0.9999834299087524
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 821424,
+      "componentType": 5125,
+      "count": 46458,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "aniandronic (https://sketchfab.com/aniandronic)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/1-mike-salcedos-number-lore-fa04ec3d30ef4ddea7bfa42100407243",
+      "title": "1 (Mike Salcedo’s Number Lore)"
+    },
+    "generator": "Sketchfab-14.86.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 1007256,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1007952,
+      "byteOffset": 1007256,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 2015208,
+      "uri": "scene.bin"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "Material_56",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.00392157,
+          0.00784314,
+          0.0235294,
+          1.0
+        ],
+        "metallicFactor": 0.0
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Material_60",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.00392157,
+          0.00784314,
+          0.0235294,
+          1.0
+        ],
+        "metallicFactor": 0.0
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Material_82",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0,
+          0.396078,
+          0.8,
+          1.0
+        ],
+        "metallicFactor": 0.0
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Material_78",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.9691240447588256
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Material_74",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.00392157,
+          0.129412,
+          0.282353,
+          1.0
+        ],
+        "metallicFactor": 0.0
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Material_64",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "metallicFactor": 0.0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "root_Material_56_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0
+          },
+          "indices": 2,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "root_Material_60_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 4,
+            "POSITION": 3
+          },
+          "indices": 5,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "root_Material_82_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 7,
+            "POSITION": 6
+          },
+          "indices": 8,
+          "material": 2,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "root_Material_78_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 10,
+            "POSITION": 9
+          },
+          "indices": 11,
+          "material": 3,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "root_Material_74_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 13,
+            "POSITION": 12
+          },
+          "indices": 14,
+          "material": 4,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "root_Material_64_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 16,
+            "POSITION": 15
+          },
+          "indices": 17,
+          "material": 5,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "fda2dd28c4734a1da9b95839a829118c.fbx"
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4,
+        7,
+        10,
+        13,
+        16,
+        19
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        5
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        6
+      ],
+      "matrix": [
+        0.43660128116607666,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.13049617409706116,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.21830064058303833,
+        0.0,
+        0.009736908599734306,
+        0.1303960382938385,
+        0.20001102983951569,
+        1.0
+      ],
+      "name": "Object_5"
+    },
+    {
+      "mesh": 0,
+      "name": "root_Material_56_0"
+    },
+    {
+      "children": [
+        8
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        9
+      ],
+      "matrix": [
+        0.022923890501260757,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.1087806448340416,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0543903224170208,
+        0.0,
+        0.30972009897232056,
+        0.4904738962650299,
+        0.14885132014751434,
+        1.0
+      ],
+      "name": "Object_8"
+    },
+    {
+      "mesh": 1,
+      "name": "root_Material_60_0"
+    },
+    {
+      "children": [
+        11
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        12
+      ],
+      "matrix": [
+        0.8120090961456299,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        1.1641887426376343,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3109312355518341,
+        0.0,
+        -0.0063594975508749485,
+        -0.011437973938882351,
+        0.14082853496074677,
+        1.0
+      ],
+      "name": "Object_11"
+    },
+    {
+      "mesh": 2,
+      "name": "root_Material_82_0"
+    },
+    {
+      "children": [
+        14
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        15
+      ],
+      "matrix": [
+        0.2661472260951996,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.21066012978553772,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.07783104479312897,
+        0.0,
+        0.010713616386055946,
+        0.2619306147098541,
+        0.18795232474803925,
+        1.0
+      ],
+      "name": "Object_14"
+    },
+    {
+      "mesh": 3,
+      "name": "root_Material_78_0"
+    },
+    {
+      "children": [
+        17
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        18
+      ],
+      "matrix": [
+        0.265583872795105,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.12175504118204117,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1327919363975525,
+        0.0,
+        0.013185524381697178,
+        0.31217437982559204,
+        0.21088188886642456,
+        1.0
+      ],
+      "name": "Object_17"
+    },
+    {
+      "mesh": 4,
+      "name": "root_Material_74_0"
+    },
+    {
+      "children": [
+        20
+      ],
+      "name": "root"
+    },
+    {
+      "children": [
+        21
+      ],
+      "matrix": [
+        0.20340010523796082,
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.14307262003421783,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.06298616528511047,
+        0.0,
+        0.005279991310089827,
+        0.2780650854110718,
+        0.20770686864852905,
+        1.0
+      ],
+      "name": "Object_20"
+    },
+    {
+      "mesh": 5,
+      "name": "root_Material_64_0"
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}

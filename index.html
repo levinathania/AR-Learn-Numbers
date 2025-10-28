@@ -1,0 +1,68 @@
+<!doctype HTML>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>AR Pengenalan Angka 1–4</title>
+    <script src="js/aframe.min.js"></script>
+    <script src="js/aframe-ar.js"></script>
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+
+  <body>
+    <a-scene embedded vr-mode-ui="enabled: false;" arjs="debugUIEnabled: true;">
+
+    <a-assets>
+        <a-asset-item id="one" src="models/one.gltf"></a-asset-item>
+        <a-asset-item id="two" src="models/two.gltf"></a-asset-item>
+        <a-asset-item id="three" src="models/three.gltf"></a-asset-item>
+        <a-asset-item id="four" src="models/four.gltf"></a-asset-item>
+	</a-assets>
+
+    <a-marker type="pattern" url="data/one.patt">
+        <a-entity   position="0 0 0"
+                    rotation="0 0 0" 
+                    scale="1 1 1"
+                    gltf-model="#one" 
+                    animation-mixer="clip: Scene;">
+        </a-entity>
+    </a-marker>
+
+    <a-marker type="pattern" url="data/two.patt">
+        <a-entity   position="0 0 0"
+                    rotation="0 0 0" 
+                    scale="1 1 1"
+                    gltf-model="#two" 
+                    animation-mixer="clip: Scene;">
+        </a-entity>
+    </a-marker>
+
+    <a-marker type="pattern" url="data/three.patt">
+        <a-entity   position="0 0 0"
+                    rotation="0 0 0" 
+                    scale="1 1 1"
+                    gltf-model="#three" 
+                    animation-mixer="clip: Scene;">
+        </a-entity>
+    </a-marker>
+
+    <a-marker type="pattern" url="data/four.patt">
+        <a-entity   position="0 0 0"
+                    rotation="0 0 0" 
+                    scale="1 1 1"
+                    gltf-model="#four" 
+                    animation-mixer="clip: Scene;">
+        </a-entity>
+    </a-marker>
+
+    
+    
+    <a-entity camera></a-entity>
+    
+</a-scene>
+  </body>
+</html>
